@@ -3,6 +3,9 @@
 An interactive Business Intelligence dashboard built in **Power BI** to analyze Blinkit's sales performance, customer satisfaction, and inventory distribution. This project transforms raw retail data into meaningful business insights through interactive visualizations and KPI-driven analytics.
 
 ---
+**Disclaimer :**
+The dataset used in this project has not been independently verified and should not be considered an authoritative source for real-world analysis. It was used solely for learning, practice, and demonstrating Power BI dashboard development, data visualization, and analytical skills.
+---
 
 ## Project Overview
 
